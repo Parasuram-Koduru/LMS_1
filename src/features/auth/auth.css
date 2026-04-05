@@ -2,18 +2,18 @@
 
 /* ── TOKENS ── */
 :root {
-  --bg:           #F8F7F4;
-  --panel:        #0F0E17;
-  --accent:       #6C4EF6;
-  --accent-light: #8B6FF8;
-  --accent-glow:  rgba(108,78,246,0.22);
+  --bg:           #DCE1DE;
+  --panel:        #1F2421;
+  --accent:       #216869;
+  --accent-light: #49A078;
+  --accent-glow:  rgba(33,104,105,0.22);
   --danger:       #E5484D;
-  --success:      #30A46C;
+  --success:      #49A078;
   --warn:         #F59E0B;
-  --text-1:       #0F0E17;
-  --text-2:       #6B6B7B;
-  --text-3:       #9999AA;
-  --border:       #E4E3EC;
+  --text-1:       #1F2421;
+  --text-2:       #4A5550;
+  --text-3:       #8A9E99;
+  --border:       #C8D4D0;
   --white:        #FFFFFF;
 }
 
@@ -43,19 +43,19 @@
 .auth-left__grid {
   position: absolute; inset: 0;
   background-image:
-    linear-gradient(rgba(108,78,246,0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(108,78,246,0.06) 1px, transparent 1px);
+    linear-gradient(rgba(33,104,105,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(33,104,105,0.06) 1px, transparent 1px);
   background-size: 48px 48px;
   pointer-events: none;
 }
 .auth-left__orb-top {
   position: absolute; width: 560px; height: 560px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(108,78,246,0.32) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(33,104,105,0.32) 0%, transparent 68%);
   top: -140px; right: -190px; pointer-events: none;
 }
 .auth-left__orb-bot {
   position: absolute; width: 380px; height: 380px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(108,78,246,0.16) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(33,104,105,0.16) 0%, transparent 68%);
   bottom: -90px; left: -90px; pointer-events: none;
 }
 
@@ -63,9 +63,9 @@
 .brand { display: flex; align-items: center; gap: 12px; position: relative; z-index: 2; }
 .brand__icon {
   width: 44px; height: 44px; border-radius: 13px;
-  background: linear-gradient(135deg, #6C4EF6, #9B72FF);
+  background: linear-gradient(135deg, #216869, #49A078);
   display: flex; align-items: center; justify-content: center;
-  font-size: 22px; box-shadow: 0 4px 20px rgba(108,78,246,0.55);
+  font-size: 22px; box-shadow: 0 4px 20px rgba(33,104,105,0.55);
   flex-shrink: 0;
 }
 .brand__name {
@@ -80,7 +80,7 @@
   font-size: 40px; font-weight: 700; color: var(--white);
   line-height: 1.16; letter-spacing: -0.5px; margin-bottom: 18px;
 }
-.left-heading span { color: #9B72FF; }
+.left-heading span { color: #9CC5A1; }
 .left-sub {
   position: relative; z-index: 2;
   font-size: 15px; color: rgba(255,255,255,0.48);
@@ -110,7 +110,7 @@
 .testimonial__author { display: flex; align-items: center; gap: 11px; margin-top: 16px; }
 .testimonial__avatar {
   width: 36px; height: 36px; border-radius: 50%;
-  background: linear-gradient(135deg, #6C4EF6, #E879F9);
+  background: linear-gradient(135deg, #216869, #49A078);
   display: flex; align-items: center; justify-content: center;
   font-size: 13px; font-weight: 700; color: white; flex-shrink: 0;
 }
@@ -131,7 +131,7 @@
 @media (max-width: 900px) { .mobile-brand { display: flex; } }
 .mobile-brand__icon {
   width: 38px; height: 38px; border-radius: 10px;
-  background: linear-gradient(135deg, #6C4EF6, #9B72FF);
+  background: linear-gradient(135deg, #216869, #49A078);
   display: flex; align-items: center; justify-content: center;
   font-size: 18px; box-shadow: 0 3px 12px rgba(108,78,246,0.42);
   flex-shrink: 0;
@@ -143,7 +143,7 @@
 
 /* ── PAGE TOGGLE ── */
 .page-toggle {
-  display: flex; background: #EEECF8; border-radius: 12px;
+  display: flex; background: #D4E8E4; border-radius: 12px;
   padding: 4px; margin-bottom: 36px;
 }
 .toggle-btn {
@@ -195,7 +195,7 @@
   box-shadow: 0 4px 14px rgba(108,78,246,0.12);
 }
 .role-card--selected {
-  border-color: var(--accent); background: #F5F2FF;
+  border-color: var(--accent); background: #E8F5EE;
   box-shadow: 0 0 0 3px var(--accent-glow);
 }
 .role-card__icon  { font-size: 22px; margin-bottom: 6px; }
@@ -290,7 +290,7 @@
 /* ── SUBMIT BTN ── */
 .submit-btn {
   width: 100%; padding: 14px;
-  background: linear-gradient(135deg, #6C4EF6, #9B72FF);
+  background: linear-gradient(135deg, #216869, #49A078);
   color: white; border: none; border-radius: 12px;
   font-size: 15px; font-weight: 600; font-family: 'DM Sans', sans-serif;
   cursor: pointer; letter-spacing: 0.2px;
@@ -376,7 +376,7 @@
 .success-screen { text-align: center; padding: 36px 0; }
 .success-ring {
   width: 82px; height: 82px; border-radius: 50%;
-  background: linear-gradient(135deg, #6C4EF6, #9B72FF);
+  background: linear-gradient(135deg, #216869, #49A078);
   display: flex; align-items: center; justify-content: center;
   margin: 0 auto 24px; font-size: 38px;
   box-shadow: 0 8px 32px rgba(108,78,246,0.42);
@@ -387,8 +387,8 @@
 .success-sub   { font-size:14px; color:var(--text-2); line-height:1.7; margin-bottom:28px; }
 .success-badge {
   display: inline-flex; align-items: center; gap: 10px;
-  padding: 14px 22px; background: #F5F2FF;
-  border-radius: 12px; border: 1.5px solid #DDD6FE; margin-bottom: 20px;
+  padding: 14px 22px; background: #E8F5EE;
+  border-radius: 12px; border: 1.5px solid #9CC5A1; margin-bottom: 20px;
 }
 .success-badge__icon  { font-size: 22px; }
 .success-badge__label { font-size: 13px; font-weight: 600; color: var(--text-1); }
@@ -412,7 +412,7 @@
 .dash-sub { font-size: 15px; color: var(--text-2); }
 .dash-back {
   margin-top: 12px; padding: 12px 32px;
-  background: linear-gradient(135deg, #6C4EF6, #9B72FF);
+  background: linear-gradient(135deg, #216869, #49A078);
   color: white; border: none; border-radius: 10px;
   font-size: 14px; font-weight: 600; cursor: pointer;
   font-family: 'DM Sans', sans-serif;

@@ -10,7 +10,7 @@ export default function LeftPanel() {
       {/* Brand */}
       <div className="brand">
         <div className="brand__icon">🚀</div>
-        <div className="brand__name">ResoBrand LMS</div>
+        <div className="brand__name">ResoBrand <span style={{color: '#9CC5A1'}}>LMS</span></div>
       </div>
 
       {/* Hero */}
@@ -35,7 +35,7 @@ export default function LeftPanel() {
       {/* Testimonial */}
       <div className="testimonial">
         <div className="testimonial__text">
-          "Rocket LMS transformed how our team upskills. The instructor tools
+          "ResoBrand LMS transformed how our team upskills. The instructor tools
           are leagues ahead of any other platform we've tried."
         </div>
         <div className="testimonial__author">
