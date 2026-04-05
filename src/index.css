@@ -1,0 +1,7 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; -webkit-font-smoothing: antialiased; }
+body { font-family: 'DM Sans', sans-serif; background: #F8F7F4; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D0DC; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #6C4EF6; }
